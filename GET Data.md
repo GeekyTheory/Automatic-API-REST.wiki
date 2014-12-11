@@ -137,4 +137,4 @@ The PHP file "getDatata.php" will listen "GET" calls, the parameters you can use
 
 * Output Format for numItem
 
- ´´´{"data":239,"dbInfo":""}´´´
+<pre class="lang:php decode:true">{"data":239,"dbInfo":""}</pre>
