@@ -116,5 +116,10 @@ The PHP file "getDatata.php" will listen "GET" calls, the parameters you can use
 | Example | http://domaim.com/AutomaticApiRest/getData.php?t=tableName&c=columnName1,columnName2w=columnName:'String' |
 | Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&w=Code:%27ATF%27) |
 
+
 * Note 1: The conversion of = is : in our URI
-* Note 2: We can add more where parameter with AND/OR clausure ie: getData.php?t=Country&c=Code,Name&w=Code:'ATF' AND Name:'hello'
+* Note 2: We can add more where parameter with AND/OR clausure ie:
+
+<pre class="lang:php decode:true">
+getData.php?t=Country&c=Code,Name&w=Code:'ATF' AND Name:'hello'
+</pre>
