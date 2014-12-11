@@ -118,3 +118,19 @@ The PHP file "getDatata.php" will listen "GET" calls, the parameters you can use
 
 * Note 1: The conversion of = is : in our URI
 * Note 2: We can add more where parameter with AND/OR clausure ie: http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&w=Code:%27ATF%27%20AND%20Name:%27French%20Southern%20territories%27
+
+
+| Name | f |
+|---|---|
+| Method | GET |
+| Description | Format, default: json ; This parameter will be used for choice between xml or json format |
+| Example | http://domaim.com/AutomaticApiRest/getData.php?f=json&t=tableName |
+| Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?f=json&t=Country) |
+
+| Name | opt |
+|---|---|
+| Method | GET |
+| Description | opt parameter is used for optional function  |
+| Optional Functions | numItems: Return number of items of the query  |
+| Example | http://domaim.com/AutomaticApiRest/getData.php?opt=numItems&t=tableName |
+| Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?opt=numItems&t=Country) |
