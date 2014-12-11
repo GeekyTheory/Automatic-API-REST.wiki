@@ -131,6 +131,10 @@ The PHP file "getDatata.php" will listen "GET" calls, the parameters you can use
 |---|---|
 | Method | GET |
 | Description | opt parameter is used for optional function  |
-| Optional Functions | numItems: Return number of items of the query  |
-| Example | http://domaim.com/AutomaticApiRest/getData.php?opt=numItems&t=tableName |
-| Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?opt=numItems&t=Country) |
+| Optional Functions | numItem: Return number of items of the query  |
+| Example | http://domaim.com/AutomaticApiRest/getData.php?opt=numItem&t=tableName |
+| Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?opt=numItem&t=Country) |
+
+* Output Format for numItem
+
+ ´´´{"data":239,"dbInfo":""}´´´
