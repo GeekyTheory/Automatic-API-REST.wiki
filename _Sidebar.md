@@ -1,7 +1,7 @@
-* [**Home**]((https://github.com/GeekyTheory/Automatic-API-REST/wiki/)
-* [**Installation**]((https://github.com/GeekyTheory/Automatic-API-REST/wiki/Installation)
+* [**Home**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/)
+* [**Installation**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Installation)
 * Documentation
-    * [**User Guide**]((https://github.com/GeekyTheory/Automatic-API-REST/wiki/User-guide)
+    * [**User Guide**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/User-guide)
     * [**Tutorials**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Tutorials)
         * [**Hello World in PHP**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Hello-World-in-PHP)
     * [**Publications**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Publications)
