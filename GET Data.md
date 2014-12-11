@@ -100,3 +100,21 @@ The PHP file "getDatata.php" will listen "GET" calls, the parameters you can use
 | Description | Order By (ASC/DESC) parameter  |
 | Example | http://domaim.com/AutomaticApiRest/getData.php?t=tableName&c=columnName1,columnName2&o=ColumnName&s=asc |
 | Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&o=Name&s=asc) |
+
+
+| Name | l |
+|---|---|
+| Method | GET |
+| Description | Limit  |
+| Example | http://domaim.com/AutomaticApiRest/getData.php?t=tableName&c=columnName1,columnName2&l=limit |
+| Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&l=0,10) |
+
+| Name | w |
+|---|---|
+| Method | GET |
+| Description | Where condition |
+| Example | http://domaim.com/AutomaticApiRest/getData.php?t=tableName&c=columnName1,columnName2w=columnName:'String' |
+| Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&w=Code:%27ATF%27) |
+
+** Note 1: The conversion of = is : in our URI
+** Note 2: We can add more where parameter with AND/OR clausure ie: getData.php?t=Country&c=Code,Name&w=Code:'ATF' AND Name:'hello'
