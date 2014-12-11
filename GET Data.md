@@ -92,3 +92,11 @@ The PHP file "getDatata.php" will listen "GET" calls, the parameters you can use
 | Description | Get information from column, this parameter must be used with "t" parameter |
 | Example | http://domaim.com/AutomaticApiRest/getData.php?t=tableName&c=columnName1,columnName2... |
 | Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name) |
+
+
+| Name | o,s |
+|---|---|
+| Method | GET |
+| Description | Order By (ASC/DESC) parameter  |
+| Example | http://domaim.com/AutomaticApiRest/getData.php?t=tableName&c=columnName1,columnName2&o=ColumnName&s=asc |
+| Live Example | [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&o=Name&s=asc) |
