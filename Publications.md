@@ -1,4 +1,4 @@
-The following links are workshop that Automatic API REST has been involve.
+The following links are workshop about Automatic API REST
 
 [Spanish]<a href="http://geekytheory.com/automatic-api-rest/"><strong> Guia de usuario </strong></a>
 
