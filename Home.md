@@ -8,6 +8,7 @@
 * [**Resources**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Resources)
     * [**Connectors**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Connectors)
         * [**Java**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/JAVA-Connectors)
+        * [**Java**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Python-Connectors)
     * [**Tutorials**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Tutorials)
         * [**Hello World in PHP**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Hello-World-in-PHP)
     * [**Publications**](https://github.com/GeekyTheory/Automatic-API-REST/wiki/Publications)
