@@ -91,7 +91,7 @@ This example returns the values of the columns <b>Name</b> and <b>CountryCode</b
 | Method | GET/POST |
 | Description | Get information from a table |
 | Example | http://domaim.com/api/get/tableName/ |
-| Live Example | TO-RENEW - [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country) |
+| Live Example | [See Demo Example](http://automaticapirest.info/api/get/Country/) |
 
 
 | Name | [COLUMNS] |
@@ -99,7 +99,7 @@ This example returns the values of the columns <b>Name</b> and <b>CountryCode</b
 | Method | GET/POST |
 | Description | Get information from column, this parameter must be used with /[Table]/ parameter |
 | Example | http://domaim.com/api/get/tablename/column1-column2/ |
-| Live Example | TO-RENEW [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name) |
+| Live Example | [See Demo Example](http://automaticapirest.info/api/get/Country/Code-Name/) |
 
 
 | Name | o,s |
@@ -107,7 +107,7 @@ This example returns the values of the columns <b>Name</b> and <b>CountryCode</b
 | Method | GET/POST |
 | Description | Order By (ASC/DESC) parameter  |
 | Example | http://domaim.com/api/get/tableName/columnName1-columnName2/?o=ColumnName&s=asc |
-| Live Example | TO-RENEW - [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&o=Name&s=asc) |
+| Live Example | TO-RENEW - [See Demo Example](http://automaticapirest.info/api/get/Country/Code-Name/?o=Name&s=asc) |
 
 
 | Name | l |
@@ -115,17 +115,17 @@ This example returns the values of the columns <b>Name</b> and <b>CountryCode</b
 | Method | GET/POST |
 | Description | Limit  |
 | Example | http://domaim.com/api/get/tableName/columnName1-columnName2/?l=limit |
-| Live Example | TO-RENEW [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&l=0,10) |
+| Live Example | [See Demo Example](http://automaticapirest.info/api/get/Country/Code-Name/?l=0,10) |
 
 | Name | w |
 |---|---|
 | Method | GET/POST |
 | Description | Where condition |
 | Example | http://domaim.com/api/get/tableName/columnName1-columnName2/?w=columnName:'String' |
-| Live Example | TO-RENEW [See Demo Example](http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&w=Code:%27ATF%27) |
+| Live Example | [See Demo Example](http://automaticapirest.info/api/get/Country/Code-Name/?w=Code:%27ATF%27) |
 
 * Note 1: The conversion of = is : in our URI
-* Note 2: We can add more where parameter with AND/OR clausure ie: http://automaticapirest.info/demo/getData.php?t=Country&c=Code,Name&w=Code:%27ATF%27%20AND%20Name:%27French%20Southern%20territories%27
+* Note 2: We can add more where parameter with AND/OR clausure ie: [http://automaticapirest.info/api/get/Country/Code-Name/?w=Code:'ATF' AND Name:'French Southern territories']( http://automaticapirest.info/api/get/Country/Code-Name/?w=Code:'ATF' AND Name:'French Southern territories')
 
 
 | Name | f |
@@ -133,7 +133,7 @@ This example returns the values of the columns <b>Name</b> and <b>CountryCode</b
 | Method | GET/POST |
 | Description | Format, default: json ; This parameter will be used for choice between xml or json format |
 | Example | http://domaim.com/api/get/tableName/?f=json |
-| Live Example | TO-RENEW - [See Demo Example](http://automaticapirest.info/demo/getData.php?f=json&t=Country) |
+| Live Example | TO-RENEW - [See Demo Example](http://automaticapirest.info/api/get/Country/?f=json) |
 
 | Name | opt |
 |---|---|
@@ -141,7 +141,7 @@ This example returns the values of the columns <b>Name</b> and <b>CountryCode</b
 | Description | opt parameter is used for optional function  |
 | Optional Functions | numItem: Return number of items of the query  |
 | Example | http://domaim.com/api/get/tableName/?opt=numItem |
-| Live Example | TO-RENEW - [See Demo Example](http://automaticapirest.info/demo/getData.php?opt=numItem&t=Country) |
+| Live Example | TO-RENEW - [See Demo Example](http://automaticapirest.info/api/get/Country/?opt=numItem) |
 
 * Output Format for numItem
 
