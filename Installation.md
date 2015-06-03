@@ -1,5 +1,3 @@
-## Installation
-
 1. [Download the source](http://goo.gl/7kPWWP) or clone the repo in the root folder of your project. 
 2. Place it in `/var/www/YourWebPage/` (for Apache).
 3. Open the file<strong>config.php </strong> and complete all the fields with the server credencials.
