@@ -6,7 +6,7 @@
     //Decode JSON
     $json = json_decode($json);
     //Print
-    for($i=0;$i<count($json);$i++){
+    for($i=0;$i&lt;count($json);$i++){
         echo $json[$i].ID;
     }
 </pre>
